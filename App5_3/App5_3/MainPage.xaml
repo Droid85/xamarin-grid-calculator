@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="App5_3.MainPage">
+
+    <Grid Margin="5">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <BoxView Color="Red" Grid.Column="0" Grid.Row="0" Grid.RowSpan="2" />
+        <BoxView Color="Blue" Grid.Column="1" Grid.Row="0" Grid.RowSpan="2" />
+        <BoxView Color="Green" Grid.Column="2" Grid.Row="0" Grid.RowSpan="2" />
+
+        <BoxView Color="Orange" Grid.Column="0" Grid.Row="2" Grid.RowSpan="3" />
+        <BoxView Color="Aqua" Grid.Column="1" Grid.Row="2" Grid.ColumnSpan="2" />
+        <BoxView Color="Purple" Grid.Column="1" Grid.Row="3" Grid.ColumnSpan="2" />
+        <BoxView Color="Gray" Grid.Column="1" Grid.Row="4" Grid.ColumnSpan="2" />
+
+        <BoxView Color="Tomato" Grid.Column="0" Grid.Row="5" Grid.ColumnSpan="3" Grid.RowSpan="2" />
+
+        <BoxView Color="Orchid" Grid.Column="0" Grid.Row="7" Grid.ColumnSpan="3" Grid.RowSpan="2" />
+
+        <BoxView Color="SaddleBrown" Grid.Column="0" Grid.Row="9" Grid.ColumnSpan="2" Grid.RowSpan="2" />
+        <BoxView Color="Tan" Grid.Column="2" Grid.Row="9" Grid.RowSpan="2" />
+
+    </Grid>
+
+</ContentPage>
